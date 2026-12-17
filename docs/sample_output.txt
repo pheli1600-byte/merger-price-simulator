@@ -1,0 +1,17 @@
+Price sensitivity (alpha): 2SLS 30.10 (SE 1.00), OLS 28.95
+
+All two-firm mergers, ranked by predicted average price increase:
+
+         merger  avg_delta_hhi  avg_post_hhi  avg_price_change_merging_pct  avg_price_change_all_pct  median_guppi_pct
+Firm 1 + Firm 2        2584.37       5992.56                          6.30                      4.86              5.61
+Firm 1 + Firm 4         860.97       4269.16                          2.78                      1.57              1.79
+Firm 1 + Firm 3         789.44       4197.63                          2.36                      1.31              1.45
+Firm 2 + Firm 4         714.58       4122.77                          2.49                      1.24              1.64
+Firm 2 + Firm 3         666.38       4074.58                          2.14                      1.08              1.34
+Firm 1 + Firm 6         321.16       3729.35                          1.08                      0.55              0.40
+Firm 2 + Firm 6         264.81       3673.01                          0.97                      0.43              0.37
+Firm 3 + Firm 4         235.74       3643.94                          1.32                      0.38              1.18
+Firm 4 + Firm 6          78.88       3487.07                          0.64                      0.13              0.53
+Firm 3 + Firm 6          75.48       3483.67                          0.57                      0.11              0.49
+
+Saved chart to /home/claude/projects/merger-price-simulator/docs/hhi_vs_price.png
